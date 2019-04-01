@@ -1,4 +1,4 @@
-1. In IDEA open project `selenium_java` from "C:/Users/Student/Desktop/new_project"
+1. Clone Project
 2. Import setting:
   ![Alt text](https://github.com/KristineK/selenium_java_basic/blob/master/img/setup/import_1.png?raw=true "setup initial")
   ![Alt text](https://github.com/KristineK/selenium_java_basic/blob/master/img/setup/import_2.png?raw=true "setup initial")
