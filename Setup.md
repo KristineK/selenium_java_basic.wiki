@@ -1,7 +1,8 @@
 1. In IDEA open project `selenium_java` from "C:/Users/Student/Desktop/new_project"
 2. Import setting:
   ![Alt text](https://github.com/KristineK/selenium_java_basic/blob/master/img/setup/import_1.png?raw=true "setup initial")
-  ![Alt text](https://github.com/KristineK/selenium_java_basic/blob/master/img/setup/initial.png?raw=true "setup initial")
+  ![Alt text](https://github.com/KristineK/selenium_java_basic/blob/master/img/setup/import_2.png?raw=true "setup initial")
+  ![Alt text](https://github.com/KristineK/selenium_java_basic/blob/master/img/setup/import_3.png?raw=true "setup initial")
 2. In IDEA check in project structure, that:
   ![Alt text](https://github.com/KristineK/selenium_java_basic/blob/master/img/setup/initial.png?raw=true "setup initial")
    * Project has Project SDK: 1.8 with java level 8 and output folder out
