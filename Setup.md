@@ -3,7 +3,7 @@
   ![Alt text](https://github.com/KristineK/selenium_java_basic/blob/master/img/setup/import_1.png?raw=true "setup initial")
   ![Alt text](https://github.com/KristineK/selenium_java_basic/blob/master/img/setup/import_2.png?raw=true "setup initial")
   ![Alt text](https://github.com/KristineK/selenium_java_basic/blob/master/img/setup/import_3.png?raw=true "setup initial")
-2. In IDEA check in project structure, that:
+3. In IDEA check in project structure, that:
   ![Alt text](https://github.com/KristineK/selenium_java_basic/blob/master/img/setup/initial.png?raw=true "setup initial")
    * Project has Project SDK: 1.8 with java level 8 and output folder out
    ![Alt text](https://github.com/KristineK/selenium_java_basic/blob/master/img/setup/project_settings.png?raw=true "project_settings")
@@ -21,7 +21,11 @@
      * selenium-server-standalone-3.4.0
    ![Alt text](https://github.com/KristineK/selenium_java_basic/blob/master/img/setup/git_pull.png?raw=true "git pull via IDEA")
 
-3. Pull the latest changes:
+
+
+***
+
+4. Pull the latest changes:
    ![Alt text](https://github.com/KristineK/selenium_java_basic/blob/master/img/git/git_pull.png?raw=true "git pull via IDEA")
 5. Create a branch:
    ![Alt text](https://github.com/KristineK/selenium_java_basic/blob/master/img/git/git_new_branch_1.png?raw=true "git new branch 1 via IDEA")
