@@ -1,4 +1,7 @@
-1. Clone Project
+1. Clone Project:
+  ![Alt text](https://github.com/KristineK/selenium_java_basic/blob/master/img/setup/git_clone.png?raw=true "setup git_clone")
+  ![Alt text](https://github.com/KristineK/selenium_java_basic/blob/master/img/setup/git_clone_selenium.png?raw=true "setup git_clone_selenium")
+
 2. Import setting:
   ![Alt text](https://github.com/KristineK/selenium_java_basic/blob/master/img/setup/import_1.png?raw=true "setup initial")
   ![Alt text](https://github.com/KristineK/selenium_java_basic/blob/master/img/setup/import_2.png?raw=true "setup initial")
